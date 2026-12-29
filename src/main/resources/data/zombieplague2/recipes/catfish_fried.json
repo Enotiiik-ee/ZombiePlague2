@@ -1,0 +1,8 @@
+{
+  "type": "minecraft:smelting",
+  "category": "food",
+  "ingredient": {"item": "zombieplague2:catfish"},
+  "result": "zombieplague2:catfish_fried",
+  "experience": 0.35,
+  "cookingtime": 200
+}

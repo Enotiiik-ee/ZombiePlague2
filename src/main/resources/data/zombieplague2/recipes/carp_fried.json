@@ -1,0 +1,8 @@
+{
+  "type": "minecraft:smelting",
+  "category": "food",
+  "ingredient": {"item": "zombieplague2:carp"},
+  "result": "zombieplague2:carp_fried",
+  "experience": 0.35,
+  "cookingtime": 200
+}

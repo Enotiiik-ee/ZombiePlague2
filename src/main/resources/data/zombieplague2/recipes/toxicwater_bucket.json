@@ -1,0 +1,20 @@
+{
+    "type":  "minecraft:crafting_shaped",
+    "category":  "misc",
+    "pattern":  [
+                    "I",
+                    "F"
+                ],
+    "key":  {
+                "F":  {
+                          "item":  "minecraft:water_bucket"
+                      },
+                "I":  {
+                          "item":  "zombieplague2:rot_mass"
+                      }
+            },
+    "result":  {
+                   "count":  1,
+                   "item":  "zombieplague2:toxicwater_bucket"
+               }
+}

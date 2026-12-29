@@ -1,0 +1,26 @@
+{
+    "type":  "minecraft:crafting_shaped",
+    "category":  "misc",
+    "pattern":  [
+                    "FW",
+                    "SI"
+                ],
+    "key":  {
+                "W":  {
+                          "item":  "zombieplague2:box_paper"
+                      },
+                "S":  {
+                          "item":  "minecraft:stick"
+                      },
+                "F":  {
+                          "item":  "minecraft:coal"
+                      },
+                "I":  {
+                          "item":  "minecraft:paper"
+                      }
+            },
+    "result":  {
+                   "count":  1,
+                   "item":  "zombieplague2:matches"
+               }
+}

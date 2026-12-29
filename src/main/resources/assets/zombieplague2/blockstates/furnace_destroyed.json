@@ -1,0 +1,1 @@
+{"variants":{"facing=north":{"model":"zombieplague2:block/furnace_destroyed"},"facing=east":{"model":"zombieplague2:block/furnace_destroyed","y":90},"facing=south":{"model":"zombieplague2:block/furnace_destroyed","y":180},"facing=west":{"model":"zombieplague2:block/furnace_destroyed","y":270}}}

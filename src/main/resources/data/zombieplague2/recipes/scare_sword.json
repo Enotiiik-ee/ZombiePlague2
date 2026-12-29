@@ -1,0 +1,21 @@
+{
+    "type":  "minecraft:crafting_shaped",
+    "category":  "equipment",
+    "pattern":  [
+                    "F",
+                    "F",
+                    "I"
+                ],
+    "key":  {
+                "F":  {
+                          "item":  "zombieplague2:scare_pumpkin"
+                      },
+                "I":  {
+                          "item":  "minecraft:stick"
+                      }
+            },
+    "result":  {
+                   "count":  1,
+                   "item":  "zombieplague2:scare_sword"
+               }
+}

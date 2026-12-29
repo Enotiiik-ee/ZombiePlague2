@@ -1,0 +1,10 @@
+{
+    "type":  "minecraft:smelting",
+    "category":  "misc",
+    "ingredient":  {
+                       "item":  "zombieplague2:manyscrap"
+                   },
+    "result":  "minecraft:iron_ingot",
+    "experience":  2,
+    "cookingtime":  200
+}

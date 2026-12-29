@@ -1,0 +1,8 @@
+{
+  "type": "minecraft:smelting",
+  "category": "food",
+  "ingredient": {"item": "zombieplague2:tuna"},
+  "result": "zombieplague2:tuna_fried",
+  "experience": 0.35,
+  "cookingtime": 200
+}

@@ -1,0 +1,90 @@
+package ru.bouh.zombieplague2.loot;
+
+import java.util.HashSet;
+import java.util.Set;
+
+/** Port of 1.7.10 LootTier1Labs loot tables (static sets only; the loot-case blocks are not ported yet). */
+public final class LootTier1Labs {
+    public static final Set<LootSpawnManager> lootManagerSet = new HashSet<>();
+    private static final Set<ItemToSpawn> armorList = new HashSet<>();
+    private static final Set<ItemToSpawn> specialList = new HashSet<>();
+    private static final Set<ItemToSpawn> toolList = new HashSet<>();
+    private static final Set<ItemToSpawn> miscList = new HashSet<>();
+    private static final Set<ItemToSpawn> labMaterialList = new HashSet<>();
+
+    static {
+        lootManagerSet.add(new LootSpawnManager(specialList, 1, 44));
+        lootManagerSet.add(new LootSpawnManager(toolList, 1, 14));
+        lootManagerSet.add(new LootSpawnManager(armorList, 1, 2));
+        lootManagerSet.add(new LootSpawnManager(miscList, 1, 20));
+        lootManagerSet.add(new LootSpawnManager(labMaterialList, 1, 20));
+        armorList.add(new ItemToSpawn(ru.bouh.zombieplague2.registry.ZpItems.RAD_HELMET.get(), 1.0F, 0.9F, 15));
+        armorList.add(new ItemToSpawn(ru.bouh.zombieplague2.registry.ZpItems.RAD_CHESTPLATE.get(), 1.0F, 0.9F, 15));
+        armorList.add(new ItemToSpawn(ru.bouh.zombieplague2.registry.ZpItems.RAD_LEGGINGS.get(), 1.0F, 0.9F, 15));
+        armorList.add(new ItemToSpawn(ru.bouh.zombieplague2.registry.ZpItems.RAD_BOOTS.get(), 1.0F, 0.9F, 15));
+        armorList.add(new ItemToSpawn(ru.bouh.zombieplague2.registry.ZpItems.INDCOSTUME_HELMET.get(), 1.0F, 0.9F, 10));
+        armorList.add(new ItemToSpawn(ru.bouh.zombieplague2.registry.ZpItems.INDCOSTUME_CHESTPLATE.get(), 1.0F, 0.9F, 10));
+        armorList.add(new ItemToSpawn(ru.bouh.zombieplague2.registry.ZpItems.INDCOSTUME_LEGGINGS.get(), 1.0F, 0.9F, 10));
+        armorList.add(new ItemToSpawn(ru.bouh.zombieplague2.registry.ZpItems.INDCOSTUME_BOOTS.get(), 1.0F, 0.9F, 10));
+        toolList.add(new ItemToSpawn(ru.bouh.zombieplague2.registry.ZpItems.SCREWDRIVER.get(), 1.0F, 0.95F, 12));
+        toolList.add(new ItemToSpawn(ru.bouh.zombieplague2.registry.ZpItems.HAMMER.get(), 1.0F, 0.95F, 12));
+        toolList.add(new ItemToSpawn(ru.bouh.zombieplague2.registry.ZpItems.HATCHET.get(), 1.0F, 0.95F, 5));
+        toolList.add(new ItemToSpawn(ru.bouh.zombieplague2.registry.ZpItems.SLEDGEHAMMER.get(), 1.0F, 0.95F, 5));
+        toolList.add(new ItemToSpawn(ru.bouh.zombieplague2.registry.ZpItems.M_SCISSORS.get(), 1.0F, 0.95F, 10));
+        toolList.add(new ItemToSpawn(ru.bouh.zombieplague2.registry.ZpItems.WRENCH.get(), 1.0F, 0.95F, 10));
+        toolList.add(new ItemToSpawn(ru.bouh.zombieplague2.registry.ZpItems.STEEL_PICKAXE.get(), 1.0F, 0.9F, 14));
+        toolList.add(new ItemToSpawn(ru.bouh.zombieplague2.registry.ZpItems.STEEL_AXE.get(), 1.0F, 0.9F, 14));
+        toolList.add(new ItemToSpawn(ru.bouh.zombieplague2.registry.ZpItems.TITAN_AXE.get(), 1.0F, 0.9F, 10));
+        toolList.add(new ItemToSpawn(ru.bouh.zombieplague2.registry.ZpItems.TITAN_PICKAXE.get(), 1.0F, 0.9F, 8));
+        miscList.add(new ItemToSpawn(ru.bouh.zombieplague2.registry.ZpItems.STEEL_INGOT.get(), 1, 6));
+        miscList.add(new ItemToSpawn(ru.bouh.zombieplague2.registry.ZpItems.TITAN_INGOT.get(), 1, 1));
+        miscList.add(new ItemToSpawn(ru.bouh.zombieplague2.registry.ZpItems.RAW_TITAN.get(), 1, 1));
+        miscList.add(new ItemToSpawn(ru.bouh.zombieplague2.registry.ZpItems.CBS.get(), 1.0F, 0.8F, 5));
+        miscList.add(new ItemToSpawn(ru.bouh.zombieplague2.registry.ZpItems.DOSIMETER.get(), 1.0F, 0.8F, 5));
+        miscList.add(new ItemToSpawn(ru.bouh.zombieplague2.registry.ZpItems.TANNING.get(), 1, 2));
+        miscList.add(new ItemToSpawn(ru.bouh.zombieplague2.registry.ZpItems.CEMENT.get(), 1, 14));
+        miscList.add(new ItemToSpawn(net.minecraft.world.item.Items.LAVA_BUCKET, 1, 4));
+        miscList.add(new ItemToSpawn(ru.bouh.zombieplague2.registry.ZpItems.SOLID_FUEL.get(), 1, 6));
+        miscList.add(new ItemToSpawn(net.minecraft.world.item.Items.IRON_INGOT, 2, 0.8F, 5));
+        miscList.add(new ItemToSpawn(net.minecraft.world.item.Items.GOLD_INGOT, 1, 5));
+        miscList.add(new ItemToSpawn(ru.bouh.zombieplague2.registry.ZpItems.RAW_IRON.get(), 2, 0.8F, 5));
+        miscList.add(new ItemToSpawn(ru.bouh.zombieplague2.registry.ZpItems.RAW_GOLD.get(), 1, 5));
+        miscList.add(new ItemToSpawn(ru.bouh.zombieplague2.registry.ZpItems.BRASS_MATERIAL.get(), 9, 0.82F, 2));
+        miscList.add(new ItemToSpawn(net.minecraft.world.item.Items.DIAMOND, 1, 5));
+        miscList.add(new ItemToSpawn(net.minecraft.world.item.Items.EMERALD, 1, 5));
+        miscList.add(new ItemToSpawn(ru.bouh.zombieplague2.registry.ZpItems.ELECTRONIC.get(), 1, 8));
+        miscList.add(new ItemToSpawn(ru.bouh.zombieplague2.registry.ZpItems.BATTERY.get(), 1, 8));
+        miscList.add(new ItemToSpawn(ru.bouh.zombieplague2.registry.ZpItems.COILS.get(), 1, 8));
+        labMaterialList.add(new ItemToSpawn(net.minecraft.world.item.Items.REDSTONE, 32, 0.7F, 8));
+        labMaterialList.add(new ItemToSpawn(net.minecraft.world.item.Items.GLOWSTONE_DUST, 4, 0.7F, 8));
+        labMaterialList.add(new ItemToSpawn(ru.bouh.zombieplague2.registry.ZpBlocks.LAMP.get().asItem(), 1, 6));
+        labMaterialList.add(new ItemToSpawn(ru.bouh.zombieplague2.registry.ZpBlocks.BLOCK_LAMP.get().asItem(), 1, 6));
+        labMaterialList.add(new ItemToSpawn(net.minecraft.world.item.Items.BLAZE_POWDER, 1, 6));
+        labMaterialList.add(new ItemToSpawn(net.minecraft.world.item.Items.FERMENTED_SPIDER_EYE, 1, 6));
+        labMaterialList.add(new ItemToSpawn(net.minecraft.world.item.Items.GLISTERING_MELON_SLICE, 1, 6));
+        labMaterialList.add(new ItemToSpawn(net.minecraft.world.item.Items.EXPERIENCE_BOTTLE, 1, 6));
+        labMaterialList.add(new ItemToSpawn(net.minecraft.world.item.Items.GHAST_TEAR, 1, 6));
+        labMaterialList.add(new ItemToSpawn(net.minecraft.world.item.Items.MAGMA_CREAM, 1, 6));
+        labMaterialList.add(new ItemToSpawn(net.minecraft.world.item.Items.NETHER_WART, 1, 6));
+        labMaterialList.add(new ItemToSpawn(net.minecraft.world.item.Items.SUGAR, 1, 6));
+        labMaterialList.add(new ItemToSpawn(net.minecraft.world.item.Items.CAULDRON, 1, 6));
+        labMaterialList.add(new ItemToSpawn(net.minecraft.world.item.Items.SLIME_BALL, 1, 6));
+        labMaterialList.add(new ItemToSpawn(net.minecraft.world.item.Items.GOLDEN_CARROT, 1, 6));
+        labMaterialList.add(new ItemToSpawn(net.minecraft.world.item.Items.SPIDER_EYE, 1, 6));
+        specialList.add(new ItemToSpawn(ru.bouh.zombieplague2.registry.ZpBlocks.URANIUM.get().asItem(), 2, 0.1F, 4));
+        specialList.add(new ItemToSpawn(net.minecraft.world.item.Items.GUNPOWDER, 12, 0.7F, 6));
+        specialList.add(new ItemToSpawn(ru.bouh.zombieplague2.registry.ZpItems.TOXICWATER_BUCKET.get(), 1, 6));
+        specialList.add(new ItemToSpawn(net.minecraft.world.item.Items.ENDER_PEARL, 1, 4));
+        specialList.add(new ItemToSpawn(ru.bouh.zombieplague2.registry.ZpItems.ACID_BUCKET.get(), 1, 4));
+        specialList.add(new ItemToSpawn(ru.bouh.zombieplague2.registry.ZpItems.CHEMICALS2.get(), 1.0F, 1.0F, 1.0F, 4));
+        specialList.add(new ItemToSpawn(ru.bouh.zombieplague2.registry.ZpItems.CHEMICALS1_A.get(), 1, 8));
+        specialList.add(new ItemToSpawn(ru.bouh.zombieplague2.registry.ZpItems.CHEMICALS1.get(), 0.0F, 1.0F, 0.99F, 6));
+        specialList.add(new ItemToSpawn(ru.bouh.zombieplague2.registry.ZpItems.CHEMICALS1_B.get(), 1, 8));
+        specialList.add(new ItemToSpawn(ru.bouh.zombieplague2.registry.ZpItems.CHEMICALS1_C.get(), 0.0F, 1.0F, 0.99F, 6));
+        specialList.add(new ItemToSpawn(ru.bouh.zombieplague2.registry.ZpItems.BLOOD_MATERIAL.get(), 1, 8));
+        specialList.add(new ItemToSpawn(ru.bouh.zombieplague2.registry.ZpItems.CHEMRES.get(), 1, 10));
+        specialList.add(new ItemToSpawn(ru.bouh.zombieplague2.registry.ZpItems.ANTIRADIATION_PILL.get(), 1, 6));
+        specialList.add(new ItemToSpawn(ru.bouh.zombieplague2.registry.ZpItems.ACID.get(), 1, 10));
+        specialList.add(new ItemToSpawn(ru.bouh.zombieplague2.registry.ZpItems.HOLYWATER.get(), 1, 10));
+    }
+}

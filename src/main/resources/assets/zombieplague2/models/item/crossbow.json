@@ -1,0 +1,1 @@
+{"parent":"minecraft:item/generated","textures":{"layer0":"zombieplague2:item/crossbow_0"},"overrides":[{"predicate":{"zombieplague2:loaded":1},"model":"zombieplague2:item/crossbow_1"}]}

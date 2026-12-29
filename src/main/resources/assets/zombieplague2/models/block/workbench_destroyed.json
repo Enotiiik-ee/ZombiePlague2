@@ -1,0 +1,1 @@
+{"parent":"minecraft:block/cube","textures":{"down":"minecraft:block/oak_planks","up":"zombieplague2:block/ct_top_destroyed","north":"zombieplague2:block/ct_front_destroyed","west":"zombieplague2:block/ct_front_destroyed","south":"zombieplague2:block/ct_side_destroyed","east":"zombieplague2:block/ct_side_destroyed"}}

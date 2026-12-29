@@ -1,0 +1,27 @@
+{
+    "type":  "minecraft:crafting_shaped",
+    "category":  "equipment",
+    "pattern":  [
+                    "TWT",
+                    "WCW",
+                    "TST"
+                ],
+    "key":  {
+                "T":  {
+                          "item":  "zombieplague2:kevlar"
+                      },
+                "W":  {
+                          "item":  "zombieplague2:armor_material"
+                      },
+                "S":  {
+                          "item":  "zombieplague2:frame_leggings"
+                      },
+                "C":  {
+                          "item":  "minecraft:diamond_leggings"
+                      }
+            },
+    "result":  {
+                   "count":  1,
+                   "item":  "zombieplague2:juggernaut_leggings"
+               }
+}

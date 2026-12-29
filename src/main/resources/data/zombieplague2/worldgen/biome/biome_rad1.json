@@ -1,0 +1,21 @@
+{
+  "has_precipitation": true,
+  "temperature": 1.0,
+  "downfall": 0.5,
+  "effects": {
+    "sky_color": 13225137,
+    "fog_color": 12638463,
+    "water_color": 16774750,
+    "water_fog_color": 329011,
+    "grass_color": 16764736,
+    "foliage_color": 16764736
+  },
+  "spawners": {
+    "ambient": [
+      {"type": "minecraft:bat", "weight": 10, "minCount": 8, "maxCount": 8}
+    ]
+  },
+  "spawn_costs": {},
+  "carvers": {},
+  "features": [[], [], [], [], [], [], [], [], [], []]
+}

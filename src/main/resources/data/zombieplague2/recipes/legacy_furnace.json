@@ -1,0 +1,11 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": ["FFF", "SES", "FFF"],
+  "key": {
+    "F": {"item": "minecraft:cobblestone"},
+    "S": {"item": "minecraft:flint"},
+    "E": {"item": "zombieplague2:bellows"}
+  },
+  "result": {"item": "minecraft:furnace", "count": 1}
+}

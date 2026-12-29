@@ -1,0 +1,17 @@
+{
+    "type":  "minecraft:crafting_shaped",
+    "category":  "misc",
+    "pattern":  [
+                    "FF",
+                    "FF"
+                ],
+    "key":  {
+                "F":  {
+                          "item":  "zombieplague2:table"
+                      }
+            },
+    "result":  {
+                   "count":  1,
+                   "item":  "zombieplague2:shelves"
+               }
+}

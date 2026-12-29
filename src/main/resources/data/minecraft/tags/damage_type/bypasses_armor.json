@@ -1,0 +1,9 @@
+{
+  "replace": false,
+  "values": [
+    "zombieplague2:virus",
+    "zombieplague2:blood",
+    "zombieplague2:bullet",
+    "zombieplague2:bullet_headshot"
+  ]
+}

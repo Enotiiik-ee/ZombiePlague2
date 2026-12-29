@@ -1,0 +1,20 @@
+{
+    "type":  "minecraft:crafting_shaped",
+    "category":  "misc",
+    "pattern":  [
+                    "II",
+                    "FF"
+                ],
+    "key":  {
+                "F":  {
+                          "item":  "minecraft:oak_planks"
+                      },
+                "I":  {
+                          "item":  "minecraft:stick"
+                      }
+            },
+    "result":  {
+                   "count":  1,
+                   "item":  "zombieplague2:table"
+               }
+}

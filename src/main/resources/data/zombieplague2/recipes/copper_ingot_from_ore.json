@@ -1,0 +1,10 @@
+{
+    "type":  "minecraft:smelting",
+    "category":  "blocks",
+    "ingredient":  {
+                       "item":  "zombieplague2:copper_ore"
+                   },
+    "result":  "zombieplague2:copper_ingot",
+    "experience":  0.5,
+    "cookingtime":  200
+}

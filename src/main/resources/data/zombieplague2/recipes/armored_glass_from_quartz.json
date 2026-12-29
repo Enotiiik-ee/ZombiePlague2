@@ -1,0 +1,10 @@
+{
+    "type":  "minecraft:smelting",
+    "category":  "blocks",
+    "ingredient":  {
+                       "item":  "minecraft:quartz_block"
+                   },
+    "result":  "zombieplague2:armored_glass",
+    "experience":  2,
+    "cookingtime":  200
+}

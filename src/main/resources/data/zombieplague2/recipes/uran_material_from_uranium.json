@@ -1,0 +1,10 @@
+{
+    "type":  "minecraft:smelting",
+    "category":  "misc",
+    "ingredient":  {
+                       "item":  "zombieplague2:uranium"
+                   },
+    "result":  "zombieplague2:uran_material",
+    "experience":  50,
+    "cookingtime":  200
+}

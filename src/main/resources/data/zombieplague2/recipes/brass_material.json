@@ -1,0 +1,19 @@
+{
+    "type":  "minecraft:crafting_shaped",
+    "category":  "misc",
+    "pattern":  [
+                    "QW"
+                ],
+    "key":  {
+                "W":  {
+                          "item":  "zombieplague2:copper_ingot"
+                      },
+                "Q":  {
+                          "item":  "minecraft:iron_ingot"
+                      }
+            },
+    "result":  {
+                   "count":  1,
+                   "item":  "zombieplague2:brass_material"
+               }
+}

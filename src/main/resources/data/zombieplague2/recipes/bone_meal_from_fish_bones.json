@@ -1,0 +1,12 @@
+{
+    "type":  "minecraft:crafting_shapeless",
+    "category":  "misc",
+    "ingredients":  [
+                        {
+                            "item":  "zombieplague2:fish_bones"
+                        }
+                    ],
+    "result":  {
+                   "item":  "minecraft:bone_meal"
+               }
+}

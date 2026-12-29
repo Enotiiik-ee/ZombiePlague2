@@ -1,0 +1,1 @@
+{"variants":{"facing=down":{"model":"zombieplague2:block/torch1"},"facing=up":{"model":"zombieplague2:block/torch1"},"facing=east":{"model":"zombieplague2:block/torch1_wall"},"facing=south":{"model":"zombieplague2:block/torch1_wall","y":90},"facing=west":{"model":"zombieplague2:block/torch1_wall","y":180},"facing=north":{"model":"zombieplague2:block/torch1_wall","y":270}}}

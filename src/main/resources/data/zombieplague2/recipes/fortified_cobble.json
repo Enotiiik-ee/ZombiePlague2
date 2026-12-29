@@ -1,0 +1,21 @@
+{
+    "type":  "minecraft:crafting_shaped",
+    "category":  "building",
+    "pattern":  [
+                    "WQW",
+                    "QWQ",
+                    "WQW"
+                ],
+    "key":  {
+                "W":  {
+                          "item":  "minecraft:cobblestone"
+                      },
+                "Q":  {
+                          "item":  "minecraft:oak_planks"
+                      }
+            },
+    "result":  {
+                   "count":  4,
+                   "item":  "zombieplague2:fortified_cobble"
+               }
+}

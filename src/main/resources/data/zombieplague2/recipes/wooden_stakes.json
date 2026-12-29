@@ -1,0 +1,21 @@
+{
+    "type":  "minecraft:crafting_shaped",
+    "category":  "building",
+    "pattern":  [
+                    "FFF",
+                    "FFF",
+                    "III"
+                ],
+    "key":  {
+                "F":  {
+                          "item":  "minecraft:stick"
+                      },
+                "I":  {
+                          "item":  "minecraft:oak_planks"
+                      }
+            },
+    "result":  {
+                   "count":  4,
+                   "item":  "zombieplague2:wooden_stakes"
+               }
+}

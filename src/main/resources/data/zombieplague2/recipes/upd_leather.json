@@ -1,0 +1,20 @@
+{
+    "type":  "minecraft:crafting_shaped",
+    "category":  "misc",
+    "pattern":  [
+                    "FF",
+                    "SF"
+                ],
+    "key":  {
+                "F":  {
+                          "item":  "minecraft:leather"
+                      },
+                "S":  {
+                          "item":  "zombieplague2:tanning"
+                      }
+            },
+    "result":  {
+                   "count":  3,
+                   "item":  "zombieplague2:upd_leather"
+               }
+}

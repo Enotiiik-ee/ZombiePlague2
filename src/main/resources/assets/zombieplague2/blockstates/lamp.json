@@ -1,0 +1,1 @@
+{"variants":{"facing=down":{"model":"zombieplague2:block/lamp"},"facing=up":{"model":"zombieplague2:block/lamp"},"facing=east":{"model":"zombieplague2:block/lamp_wall"},"facing=south":{"model":"zombieplague2:block/lamp_wall","y":90},"facing=west":{"model":"zombieplague2:block/lamp_wall","y":180},"facing=north":{"model":"zombieplague2:block/lamp_wall","y":270}}}

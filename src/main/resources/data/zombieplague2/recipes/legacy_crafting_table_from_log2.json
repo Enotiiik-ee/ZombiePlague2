@@ -1,0 +1,14 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": ["IR", "SS"],
+  "key": {
+    "I": {"item": "zombieplague2:chisel"},
+    "R": {"item": "zombieplague2:shelves"},
+    "S": [
+      {"item": "minecraft:acacia_log"},
+      {"item": "minecraft:dark_oak_log"}
+    ]
+  },
+  "result": {"item": "minecraft:crafting_table", "count": 1}
+}

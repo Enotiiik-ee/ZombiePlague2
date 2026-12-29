@@ -1,0 +1,10 @@
+{
+    "type":  "minecraft:smelting",
+    "category":  "blocks",
+    "ingredient":  {
+                       "item":  "zombieplague2:titan_ore"
+                   },
+    "result":  "zombieplague2:titan_ingot",
+    "experience":  1.25,
+    "cookingtime":  200
+}

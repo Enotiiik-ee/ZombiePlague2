@@ -1,0 +1,21 @@
+{
+    "type":  "minecraft:crafting_shaped",
+    "category":  "misc",
+    "pattern":  [
+                    "FS ",
+                    "SFS",
+                    " SF"
+                ],
+    "key":  {
+                "F":  {
+                          "item":  "zombieplague2:bandage"
+                      },
+                "S":  {
+                          "item":  "minecraft:stick"
+                      }
+            },
+    "result":  {
+                   "count":  1,
+                   "item":  "zombieplague2:tire"
+               }
+}

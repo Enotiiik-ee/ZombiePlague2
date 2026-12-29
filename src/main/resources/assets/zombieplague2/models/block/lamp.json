@@ -1,0 +1,1 @@
+{"textures":{"all":"zombieplague2:block/lamp","particle":"#all"},"elements":[{"from":[6.4,0,6.4],"to":[9.6,9.6,9.6],"faces":{"north":{"texture":"#all"},"south":{"texture":"#all"},"east":{"texture":"#all"},"west":{"texture":"#all"},"up":{"texture":"#all"},"down":{"texture":"#all"}}}]}

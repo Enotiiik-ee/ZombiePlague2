@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": ["FFF", "FSF", "WIW"],
+  "key": {
+    "F": {"item": "zombieplague2:armored_glass"},
+    "S": {"item": "minecraft:nether_star"},
+    "I": {"item": "zombieplague2:lamp"},
+    "W": {"item": "minecraft:obsidian"}
+  },
+  "result": {"item": "minecraft:beacon", "count": 1}
+}

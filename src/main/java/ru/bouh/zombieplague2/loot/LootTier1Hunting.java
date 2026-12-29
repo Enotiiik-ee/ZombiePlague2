@@ -1,0 +1,98 @@
+package ru.bouh.zombieplague2.loot;
+
+import java.util.HashSet;
+import java.util.Set;
+
+/** Port of 1.7.10 LootTier1Hunting loot tables (static sets only; the loot-case blocks are not ported yet). */
+public final class LootTier1Hunting {
+    public static final Set<LootSpawnManager> lootManagerSet = new HashSet<>();
+    private static final Set<ItemToSpawn> gunList = new HashSet<>();
+    private static final Set<ItemToSpawn> ammoList = new HashSet<>();
+    private static final Set<ItemToSpawn> medList = new HashSet<>();
+    private static final Set<ItemToSpawn> armorList = new HashSet<>();
+    private static final Set<ItemToSpawn> camo = new HashSet<>();
+    private static final Set<ItemToSpawn> specialList = new HashSet<>();
+    private static final Set<ItemToSpawn> toolList = new HashSet<>();
+    private static final Set<ItemToSpawn> foodList = new HashSet<>();
+    private static final Set<ItemToSpawn> modList = new HashSet<>();
+
+    static {
+        lootManagerSet.add(new LootSpawnManager(gunList, 1, 12));
+        lootManagerSet.add(new LootSpawnManager(ammoList, 1, 4, 0.3F, 12));
+        lootManagerSet.add(new LootSpawnManager(medList, 1, 10));
+        lootManagerSet.add(new LootSpawnManager(specialList, 1, 8));
+        lootManagerSet.add(new LootSpawnManager(toolList, 1, 14));
+        lootManagerSet.add(new LootSpawnManager(armorList, 1, 2, 0.3F, 10));
+        lootManagerSet.add(new LootSpawnManager(camo, 1, 14));
+        lootManagerSet.add(new LootSpawnManager(foodList, 1, 3, 0.2F, 18));
+        lootManagerSet.add(new LootSpawnManager(modList, 1, 2));
+        gunList.add(new ItemToSpawn(ru.bouh.zombieplague2.items.gun.ZpGuns.CROSSBOW.get(), 0.3F, 1.0F, 0.88F, 10));
+        gunList.add(new ItemToSpawn(ru.bouh.zombieplague2.items.gun.ZpGuns.BLASER93.get(), 0.3F, 1.0F, 0.88F, 5));
+        gunList.add(new ItemToSpawn(ru.bouh.zombieplague2.items.gun.ZpGuns.M1895.get(), 0.3F, 1.0F, 0.88F, 20));
+        gunList.add(new ItemToSpawn(ru.bouh.zombieplague2.items.gun.ZpGuns.MOSIN.get(), 0.3F, 1.0F, 0.88F, 14));
+        gunList.add(new ItemToSpawn(ru.bouh.zombieplague2.items.gun.ZpGuns.SPORTER.get(), 0.3F, 1.0F, 0.88F, 20));
+        gunList.add(new ItemToSpawn(ru.bouh.zombieplague2.items.gun.ZpGuns.TOZ66.get(), 0.3F, 1.0F, 0.88F, 14));
+        gunList.add(new ItemToSpawn(ru.bouh.zombieplague2.items.gun.ZpGuns.PYTHON.get(), 0.3F, 1.0F, 0.88F, 6));
+        gunList.add(new ItemToSpawn(ru.bouh.zombieplague2.items.gun.ZpGuns.M1894.get(), 0.3F, 1.0F, 0.88F, 6));
+        gunList.add(new ItemToSpawn(ru.bouh.zombieplague2.items.gun.ZpGuns.FLARE.get(), 0.3F, 1.0F, 0.88F, 5));
+        ammoList.add(new ItemToSpawn(ru.bouh.zombieplague2.registry.ZpItems.AMMO_12.get(), 5, 0.84F, 24));
+        ammoList.add(new ItemToSpawn(ru.bouh.zombieplague2.registry.ZpItems.AMMO_7_62X54R.get(), 8, 0.84F, 12));
+        ammoList.add(new ItemToSpawn(ru.bouh.zombieplague2.registry.ZpItems.AMMO_357M.get(), 24, 0.88F, 25));
+        ammoList.add(new ItemToSpawn(ru.bouh.zombieplague2.registry.ZpItems.AMMO_22LR.get(), 32, 0.88F, 30));
+        ammoList.add(new ItemToSpawn(net.minecraft.world.item.Items.ARROW, 16, 0.88F, 8));
+        ammoList.add(new ItemToSpawn(ru.bouh.zombieplague2.registry.ZpItems.AMMO_FLARE.get(), 1, 1));
+        armorList.add(new ItemToSpawn(net.minecraft.world.item.Items.IRON_HELMET, 1.0F, 0.8F, 25));
+        armorList.add(new ItemToSpawn(net.minecraft.world.item.Items.IRON_CHESTPLATE, 1.0F, 0.8F, 25));
+        armorList.add(new ItemToSpawn(net.minecraft.world.item.Items.IRON_LEGGINGS, 1.0F, 0.8F, 25));
+        armorList.add(new ItemToSpawn(net.minecraft.world.item.Items.IRON_BOOTS, 1.0F, 0.8F, 25));
+        camo.add(new ItemToSpawn(ru.bouh.zombieplague2.registry.ZpItems.WINTER_HELMET.get(), 1.0F, 0.8F, 7));
+        camo.add(new ItemToSpawn(ru.bouh.zombieplague2.registry.ZpItems.WINTER_CHESTPLATE.get(), 1.0F, 0.8F, 7));
+        camo.add(new ItemToSpawn(ru.bouh.zombieplague2.registry.ZpItems.WINTER_LEGGINGS.get(), 1.0F, 0.8F, 7));
+        camo.add(new ItemToSpawn(ru.bouh.zombieplague2.registry.ZpItems.WINTER_BOOTS.get(), 1.0F, 0.8F, 7));
+        camo.add(new ItemToSpawn(ru.bouh.zombieplague2.registry.ZpItems.FOREST_HELMET.get(), 1.0F, 0.8F, 7));
+        camo.add(new ItemToSpawn(ru.bouh.zombieplague2.registry.ZpItems.FOREST_CHESTPLATE.get(), 1.0F, 0.8F, 7));
+        camo.add(new ItemToSpawn(ru.bouh.zombieplague2.registry.ZpItems.FOREST_LEGGINGS.get(), 1.0F, 0.8F, 7));
+        camo.add(new ItemToSpawn(ru.bouh.zombieplague2.registry.ZpItems.FOREST_BOOTS.get(), 1.0F, 0.8F, 7));
+        camo.add(new ItemToSpawn(ru.bouh.zombieplague2.registry.ZpItems.SAND_HELMET.get(), 1.0F, 0.8F, 7));
+        camo.add(new ItemToSpawn(ru.bouh.zombieplague2.registry.ZpItems.SAND_CHESTPLATE.get(), 1.0F, 0.8F, 7));
+        camo.add(new ItemToSpawn(ru.bouh.zombieplague2.registry.ZpItems.SAND_LEGGINGS.get(), 1.0F, 0.8F, 7));
+        camo.add(new ItemToSpawn(ru.bouh.zombieplague2.registry.ZpItems.SAND_BOOTS.get(), 1.0F, 0.8F, 7));
+        camo.add(new ItemToSpawn(ru.bouh.zombieplague2.registry.ZpItems.BALACLAVA.get(), 1.0F, 0.8F, 16));
+        toolList.add(new ItemToSpawn(ru.bouh.zombieplague2.registry.ZpItems.MACHETE.get(), 1.0F, 0.9F, 5));
+        toolList.add(new ItemToSpawn(ru.bouh.zombieplague2.registry.ZpItems.COPPER_SWORD.get(), 1.0F, 0.82F, 15));
+        toolList.add(new ItemToSpawn(ru.bouh.zombieplague2.registry.ZpItems.COPPER_SPEAR.get(), 1.0F, 0.82F, 15));
+        toolList.add(new ItemToSpawn(ru.bouh.zombieplague2.registry.ZpItems.STEEL_SPEAR.get(), 1.0F, 0.82F, 5));
+        toolList.add(new ItemToSpawn(net.minecraft.world.item.Items.IRON_SWORD, 1.0F, 0.9F, 60));
+        foodList.add(new ItemToSpawn(ru.bouh.zombieplague2.registry.ZpItems.WATER.get(), 1, 50));
+        foodList.add(new ItemToSpawn(ru.bouh.zombieplague2.registry.ZpItems.STEWED_MEAT.get(), 1, 5));
+        foodList.add(new ItemToSpawn(ru.bouh.zombieplague2.registry.ZpItems.PEA.get(), 1, 5));
+        foodList.add(new ItemToSpawn(ru.bouh.zombieplague2.registry.ZpItems.ANANAS.get(), 1, 5));
+        foodList.add(new ItemToSpawn(net.minecraft.world.item.Items.COOKED_BEEF, 1, 5));
+        foodList.add(new ItemToSpawn(net.minecraft.world.item.Items.COOKED_PORKCHOP, 1, 5));
+        foodList.add(new ItemToSpawn(ru.bouh.zombieplague2.registry.ZpItems.SOUP.get(), 1, 10));
+        foodList.add(new ItemToSpawn(ru.bouh.zombieplague2.registry.ZpItems.JAM.get(), 1, 15));
+        medList.add(new ItemToSpawn(ru.bouh.zombieplague2.registry.ZpItems.BANDAGE.get(), 1, 74));
+        medList.add(new ItemToSpawn(ru.bouh.zombieplague2.registry.ZpItems.NIGHT_VISION_PILL.get(), 1, 4));
+        medList.add(new ItemToSpawn(ru.bouh.zombieplague2.registry.ZpItems.GOOD_VISION.get(), 1, 8));
+        medList.add(new ItemToSpawn(ru.bouh.zombieplague2.registry.ZpItems.MORPHINE.get(), 1, 14));
+        modList.add(new ItemToSpawn(ru.bouh.zombieplague2.items.gun.modules.ZpModules.LASER.get(), 1, 5));
+        modList.add(new ItemToSpawn(ru.bouh.zombieplague2.items.gun.modules.ZpModules.SCOPE4X.get(), 1, 15));
+        modList.add(new ItemToSpawn(ru.bouh.zombieplague2.items.gun.modules.ZpModules.PSO4X.get(), 1, 15));
+        modList.add(new ItemToSpawn(ru.bouh.zombieplague2.items.gun.modules.ZpModules.HUNTING_SCOPE.get(), 1, 10));
+        modList.add(new ItemToSpawn(ru.bouh.zombieplague2.items.gun.modules.ZpModules.SCOPE_PU.get(), 1, 15));
+        modList.add(new ItemToSpawn(ru.bouh.zombieplague2.items.gun.modules.ZpModules.FLASH_SUPPRESSOR_RIFLE.get(), 1, 10));
+        modList.add(new ItemToSpawn(ru.bouh.zombieplague2.items.gun.modules.ZpModules.MUZZLEBRAKE_RIFLE.get(), 1, 10));
+        modList.add(new ItemToSpawn(ru.bouh.zombieplague2.items.gun.modules.ZpModules.SILENCER_RIFLE.get(), 1, 5));
+        modList.add(new ItemToSpawn(ru.bouh.zombieplague2.items.gun.modules.ZpModules.BIPOD.get(), 1, 5));
+        modList.add(new ItemToSpawn(ru.bouh.zombieplague2.items.gun.modules.ZpModules.PISTOL_SCOPE.get(), 1, 10));
+        specialList.add(new ItemToSpawn(ru.bouh.zombieplague2.registry.ZpItems.BINOCULARS.get(), 1, 25));
+        specialList.add(new ItemToSpawn(ru.bouh.zombieplague2.registry.ZpItems.AMMO_PRESS.get(), 0.1F, 1.0F, 0.9F, 5));
+        specialList.add(new ItemToSpawn(ru.bouh.zombieplague2.registry.ZpItems.REPAIR.get(), 0.1F, 1.0F, 0.9F, 10));
+        specialList.add(new ItemToSpawn(ru.bouh.zombieplague2.registry.ZpItems.LUBRICANT.get(), 1, 5));
+        specialList.add(new ItemToSpawn(net.minecraft.world.item.Items.GUNPOWDER, 4, 0.7F, 10));
+        specialList.add(new ItemToSpawn(ru.bouh.zombieplague2.registry.ZpBlocks.SANDBAG.get().asItem(), 1, 35));
+        specialList.add(new ItemToSpawn(ru.bouh.zombieplague2.registry.ZpBlocks.WIRE.get().asItem(), 1, 5));
+        specialList.add(new ItemToSpawn(ru.bouh.zombieplague2.registry.ZpItems.MATCHES.get(), 1.0F, 1.0F, 0.9F, 4));
+        specialList.add(new ItemToSpawn(ru.bouh.zombieplague2.registry.ZpItems.PNV.get(), 0.1F, 1.0F, 0.8F, 1));
+    }
+}

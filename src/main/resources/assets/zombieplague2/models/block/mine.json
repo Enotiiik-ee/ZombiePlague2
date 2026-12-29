@@ -1,0 +1,1 @@
+{"textures":{"mine":"zombieplague2:block/mine","scrap":"zombieplague2:block/scrap","particle":"#mine"},"elements":[{"from":[1,0,1],"to":[15,1,15],"faces":{"north":{"texture":"#scrap"},"south":{"texture":"#scrap"},"east":{"texture":"#scrap"},"west":{"texture":"#scrap"},"up":{"texture":"#mine"},"down":{"texture":"#mine"}}}]}

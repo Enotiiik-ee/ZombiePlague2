@@ -1,0 +1,16 @@
+{
+    "type":  "minecraft:crafting_shaped",
+    "category":  "misc",
+    "pattern":  [
+                    "FFF"
+                ],
+    "key":  {
+                "F":  {
+                          "item":  "minecraft:paper"
+                      }
+            },
+    "result":  {
+                   "count":  1,
+                   "item":  "zombieplague2:box_paper"
+               }
+}

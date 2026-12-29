@@ -1,0 +1,9 @@
+{
+  "feature": "zombieplague2:uran_ore",
+  "placement": [
+    {
+      "type": "minecraft:count",
+      "count": 1
+    }
+  ]
+}

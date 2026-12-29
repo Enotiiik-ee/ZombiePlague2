@@ -1,0 +1,11 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": ["FS", "IF"],
+  "key": {
+    "F": {"item": "zombieplague2:box_paper"},
+    "I": {"item": "zombieplague2:upd_leather"},
+    "S": {"item": "minecraft:paper"}
+  },
+  "result": {"item": "minecraft:book", "count": 3}
+}
