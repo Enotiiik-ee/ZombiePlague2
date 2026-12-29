@@ -1,0 +1,86 @@
+name: Crash report
+description: The game or server crashed, or failed to start.
+labels: ["bug", "crash"]
+body:
+  - type: checkboxes
+    id: checks
+    attributes:
+      label: Before you report
+      options:
+        - label: I searched the existing issues and this crash has not been reported yet.
+          required: true
+        - label: I am using the latest Zombie Plague Mod 2 (1.20.1 port) version.
+          required: true
+
+  - type: dropdown
+    id: target
+    attributes:
+      label: Minecraft version and loader
+      options:
+        - 1.20.1 Forge
+    validations:
+      required: true
+
+  - type: input
+    id: version
+    attributes:
+      label: Zombie Plague Mod 2 version
+      placeholder: 1.6.35_1
+    validations:
+      required: true
+
+  - type: input
+    id: forge
+    attributes:
+      label: Forge version
+      placeholder: 47.4.32
+    validations:
+      required: true
+
+  - type: dropdown
+    id: when
+    attributes:
+      label: When did it crash?
+      options:
+        - While the game was starting
+        - While loading or creating a world / joining a server
+        - During play
+        - On a dedicated server
+        - Other
+    validations:
+      required: true
+
+  - type: textarea
+    id: description
+    attributes:
+      label: What were you doing?
+      description: What you did right before the crash, and whether you can make it happen again.
+    validations:
+      required: true
+
+  - type: input
+    id: crash
+    attributes:
+      label: Crash report
+      description: |
+        Upload the crash report to https://mclo.gs and paste the link. It is in `crash-reports/` in your game
+        folder. On Forge also include any `crash-*-fml.txt` from the same time, it often names the real cause.
+      placeholder: https://mclo.gs/...
+    validations:
+      required: true
+
+  - type: input
+    id: log
+    attributes:
+      label: Full log
+      description: Upload `logs/latest.log` (or `logs/debug.log` if present) to https://mclo.gs and paste the link.
+      placeholder: https://mclo.gs/...
+
+  - type: textarea
+    id: mods
+    attributes:
+      label: Other mods
+      description: |
+        Other mods or the modpack you use (name and version). Does it also crash with only Zombie Plague Mod 2
+        installed?
+      placeholder: "Modpack X 1.2 / JEI 15.49 ... Also crashes without them: yes / no / not tested"
